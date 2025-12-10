@@ -1,0 +1,9 @@
+I solved the merge conflict in section E1 by going to VS Code and deleting the conflict markers that git made in the README.md file in the "Working" branch. I deleted the git version and left the student id there. I then remerged and push to GitLab.
+
+The three changes that I made in part C1 are:
+
+1. In team.html I changed Alex's name to Dallas which is me since he got let go from the company and I took over his position.
+
+2. In vision.html I updated the Vision statement to sound a little more like how the team and I are taking a new direction.
+
+3. In services.html I replaced the e-commerce service with our revolutionary AI Integration service.

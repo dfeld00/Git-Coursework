@@ -1,0 +1,61 @@
+commit 768c3dbc829988871e708c82eaa33f23dbf5cc14
+Merge: 5ea6333 a1d5999
+Author: Dallas Feldbush <dfeldbush00@gmail.com>
+Date:   Tue Dec 9 16:12:33 2025 -0800
+
+    resolve merge conflict
+
+commit a1d59990d496c0d03cf1b58151191312a0472407
+Author: Dallas Feldbush <dfeldbush00@gmail.com>
+Date:   Tue Dec 9 16:10:43 2025 -0800
+
+    adjusted the space below student id by one line
+
+commit 5ea6333cf954595c83b73290bb92d265d28646ca
+Merge: 89b4c56 68746c2
+Author: Dallas Feldbush <dfeldbush00@gmail.com>
+Date:   Tue Dec 9 16:08:58 2025 -0800
+
+    resolved merge conflict
+
+commit 89b4c569e2b07804739902298fd4ebf9a48b5d95
+Author: Dallas Feldbush <dfeldbush00@gmail.com>
+Date:   Tue Dec 9 16:04:21 2025 -0800
+
+    Changed student id to git version
+
+commit 68746c2b34fff9d252401340837136ea7d2ac61e
+Author: Dallas Feldbush <dfeldbush00@gmail.com>
+Date:   Tue Dec 9 15:50:56 2025 -0800
+
+    Added Student ID to README.md
+
+commit c63a9aa7dc6fb67bb303ffb273df042c21214f14
+Author: Dallas Feldbush <dfeldbush00@gmail.com>
+Date:   Tue Dec 9 15:40:48 2025 -0800
+
+    Changed Ecommerce to AI Integration as a service
+
+commit e35088317abce7206311ac1b95e8f940b92f280c
+Author: Dallas Feldbush <dfeldbush00@gmail.com>
+Date:   Tue Dec 9 15:38:06 2025 -0800
+
+    Updated the Vision
+
+commit 8bdfb9e30508c8dd2f3f0e4578f758058460ac6b
+Author: Dallas Feldbush <dfeldbush00@gmail.com>
+Date:   Tue Dec 9 15:34:24 2025 -0800
+
+    Changed Alex to Dallas in Team
+
+commit 194e1b48597d51a13e257693e74da80d2882b5c7
+Author: matt.alexander8 <matt@twocom.com>
+Date:   Thu Aug 24 14:47:21 2023 -0400
+
+    Added intial project
+
+commit 959a15aab3bfa9f105acbbf5d66930b053d28249
+Author: Matt Alexander <matt@twocom.com>
+Date:   Thu Aug 24 17:21:16 2023 +0000
+
+    Initial commit
